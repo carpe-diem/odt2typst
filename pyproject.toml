@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odt2typst"
+version = "0.1.0"
+description = "Convierte documentos OpenDocument Text (.odt) a código fuente Typst (.typ), preservando variables/campos del documento."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "lxml>=4.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+odt2typst = "odt2typst.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["odt2typst*"]
+
+[tool.uv]
+package = true
