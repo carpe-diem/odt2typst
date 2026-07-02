@@ -6,3 +6,4 @@ dist/
 .pytest_cache/
 examples/out/
 .venv/
+.DS_Store
